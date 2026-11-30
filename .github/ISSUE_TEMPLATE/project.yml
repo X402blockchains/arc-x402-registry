@@ -1,0 +1,62 @@
+name: List an Arc project
+description: Apply to list an Arc mainnet project or AI agent.
+title: "[Project] Your project name"
+body:
+  - type: markdown
+    attributes:
+      value: "Arc mainnet only: eip155:5042. Never post keys, seed phrases or private customer information. Applications are reviewed before publication."
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Project and integration details
+      description: "Website, public documentation, category and a short description."
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: logo
+    attributes:
+      label: Public logo URL
+      description: A stable URL for an image you are authorized to use.
+  - type: textarea
+    id: mainnet
+    attributes:
+      label: Arc mainnet payment evidence
+      description: "Provide a payment requirement advertising eip155:5042, the Arc USDC asset and payTo address. Add successful receipt links if available. State clearly if no production payments have occurred."
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Transaction and volume data
+      description: "Public Arc-only stats API/export URL, coverage dates, daily/15d/30d/all-time support, payment count, volume and unique buyers. Follow docs/ACTIVITY.md. Say unavailable if no complete history exists."
+  - type: input
+    id: contact
+    attributes:
+      label: Maintainer contact
+      description: Public GitHub handle or official business contact.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: This application concerns Arc mainnet (eip155:5042), not testnet.
+          required: true
+        - label: I am authorized to submit this project and its public branding.
+          required: true
+        - label: Submitted metrics exclude testnet and distinguish reported activity from verified settlement.
+          required: true
