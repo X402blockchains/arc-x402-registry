@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Arc activity format
+    url: https://github.com/X402blockchains/arc-x402-registry/blob/main/docs/ACTIVITY.md
+    about: Connect your public mainnet statistics and receipt data.
